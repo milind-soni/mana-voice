@@ -1,0 +1,73 @@
+joy 1 smile nikkori|A gentle happy smile|That makes me smile
+joy 1 niconico sumairu|Quietly pleased and content|I'm feeling pretty good
+joy 2 happy yorokobu|Happy and delighted|I'm so happy right now
+joy 2 genki runrun|Cheerful, upbeat and energetic|What a great day
+joy 3 waai banzai|Jumping with joy|Hooray, this is amazing
+joy 3 wakuwaku ukiuki tanoshimi|Excited anticipation|I can't wait for this
+joy 2 kirakira kiraan|Sparkling admiration|This looks fantastic
+celebrate 3 yatta yeay yossha gutts-pose|Triumph after hard work|We did it, we finally won
+celebrate 3 congratulations cracker|Celebrating a big win|Congratulations, we finally shipped it
+celebrate 3 dance norinori|Party and victory dance|Time to celebrate
+celebrate 2 applause pachipachi good-job|Praise and applause|Great job, well done
+celebrate 3 happy-tears kando|Happy tears of joy|I am so proud I could cry
+celebrate 2 peace haitacchi|High five, shared victory|Yes, we pulled it off
+hype 2 fight ganbaru|Determined and ready to fight|Let's do this, we can do it
+hype 3 power mukimuki|Flexing with power and strength|Go all out, maximum power
+hype 3 meramera homoo|Fired up, intense rallying cry|Go hard, give it everything you've got
+hype 3 ouen eieio furefure|Cheering the team on|Come on team, let's go
+hype 3 tension-takai hyahha koufun weei|Wild excitement and hype|Turn it up, go crazy
+hype 2 shakiin kiri doya|Confident and ready for action|I'm ready, bring it on
+hype 1 salute ok|Confident acknowledgement|You got it, I'm on it
+love 2 love heart|Love and affection|I love this so much
+love 3 kyun meromero zukyun|Smitten, heart melting|I'm in love with you
+love 1 cute kyururun|Sweet and adorable|That's so cute
+love 2 hug gyu dakitsuku|Warm comforting hug|Sending you a big hug
+love 2 kiss chu|Blowing a kiss|Kisses for you
+love 1 nadenade yoshiyoshi naderu|Caring and comforting|It's okay, I'm here for you
+love 1 shy hazukashii mojimoji|Blushing, bashful and shy|You're making me blush
+love 2 thanks orei azasu|Deep gratitude and appreciation|Thank you so much
+sad 1 sad shun|Quiet sadness|I'm feeling sad
+sad 1 shobon shonbori|Feeling down and dejected|I am feeling downhearted
+sad 1 gakkari zannen|Disappointment and regret|I was hoping it would work
+sad 2 sabishii uruuru|Loneliness, longing and tears|I miss you so much
+sad 2 ochikkomu tsurai|Hurt, pain and heartbreak|I'm heartbroken
+sad 3 cry uwaan een|Crying over a loss|We lost him, I'm in tears
+sad 3 buwaa shindoi|Overwhelming sorrow|I am overcome by grief
+sad 1 tired nemui akubi|Exhausted and sleepy|I'm so tired
+sad 2 guttari haa tameiki|Drained and worn out|I'm exhausted, what a long day
+annoyed 1 akireru yareyare|Fed up, resigned sigh|Oh come on, not again
+annoyed 1 jitome jii|Unimpressed skeptical side eye|Really, are you serious
+annoyed 2 mukatsuku iraira uzai|Irritation and annoyance|This is so annoying
+annoyed 2 punpun fuman|Sulking or complaining|That's so unfair
+annoyed 2 kuyashii gununu|Frustration after failure|It failed again, I give up
+annoyed 2 atamakakaeru achaa|Facepalm after a mistake|I can't believe I did that
+angry 2 angry oko|Anger and indignation|I'm really angry right now
+angry 2 pikipiki bikibiki|Fuming with anger|This makes my blood boil
+angry 3 gorua oraora|Furious shouting|I've had enough, stop it
+angry 3 chabudaigaeshi|Flipping a table in rage|I hate this, I'm done
+amused 1 uhuhu kusukusu fufufu|Chuckling quietly|That made me giggle
+amused 2 ahaha omoshiroi kerakera|Laughing at a joke|That's so funny
+amused 3 bakushou kusa nakiwarai|Hysterical laughter|That was hilarious, I can't stop laughing
+amused 1 niyaniya ninmari|Mischievous grin|Guess what I just did
+amused 2 wink tehe tehepero|Playful teasing and winking|Just kidding
+amused 2 hengao|Silly goofy face|I'm being silly
+surprise 1 hatena gimon|Curiosity and puzzlement|Huh, what does that mean
+surprise 2 surprise|Genuine surprise|Wow, I can't believe it
+surprise 2 pokaan nandato e|Speechless disbelief|Wait, what just happened
+surprise 3 shock gaan|Stunned and shocked|No way, oh my god
+surprise 2 hirameku naruhodo|Sudden realization|Aha, now I get it
+surprise 3 sugoi kando|Amazement and wonder|Wow, incredible
+surprise 1 wakaranai konwaku komaru|Confused and lost|I'm so confused right now
+pleading 2 please pray ogamu|Pleading with hope|Please, I'm begging you
+pleading 1 pien amaeru|Soft puppy eyes|Pretty please
+pleading 2 sorry sumimasen ayamaru|Apologetic and remorseful|I'm really sorry
+pleading 3 dogeza moushiwakenai|Desperate apology|Please forgive me
+nervous 1 sweat asease|Awkward nervous sweat|Oops, this is awkward
+nervous 2 shinpai fuan nayamu|Worried and uneasy|I'm worried about this
+nervous 1 dokidoki kinchou|Nervous anticipation|I feel nervous about tomorrow
+nervous 2 aseru awateru hawawa|Panicking and flustered|Oh no, what do we do
+nervous 3 scary gakuburu obieru|Shaking with fear|I'm terrified
+relief 2 yokatta ho|Relief and reassurance|Phew, I'm so relieved
+relief 3 safe sefusefu|Narrow escape|That was close, we made it
+relief 1 relax hokkori iyashi|Relaxed and peaceful|I feel calm now
+relief 1 suyaa neru good-night|Restful sleep|Good night, sweet dreams

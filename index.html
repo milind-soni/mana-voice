@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mana · Local dictation</title>
+<style>
+:root{color-scheme:light;--ink:#23221e;--muted:#6e6b62;--bg:#f7f6f1;--card:#fffefa;--line:#e5e2d9;--accent:#e14325;--soft:#ffe2d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.48 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{width:min(680px,94%);margin:0 auto;padding:30px 6px 50px}
+header,.row,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:clamp(26px,6vh,70px)}
+.brand{font-size:19px;font-weight:660;letter-spacing:-.6px;display:flex;align-items:center;gap:9px}
+svg{display:block}
+.local{color:var(--muted);font-size:13px;display:flex;gap:7px;align-items:center}
+.local:before{content:"";width:7px;height:7px;border-radius:50%;background:#319968}
+h1{font:500 clamp(34px,5.6vw,49px)/1.15 Georgia,serif;letter-spacing:-1.8px;margin:0 0 9px}
+p{margin:0 0 25px;color:var(--muted)}
+kbd{font:12px system-ui;border:1px solid var(--line);background:var(--card);padding:2px 6px;border-radius:5px;box-shadow:0 1px var(--line)}
+section{border:1px solid var(--line);border-radius:21px;background:var(--card);padding:18px 20px;box-shadow:0 8px 24px #342e1410,0 1px 2px #342e1407}
+button,textarea{font:inherit;color:inherit}
+button{cursor:pointer;padding:8px 12px;border-radius:10px;font-size:14px;border:0;background:transparent;transition:.15s background}
+button:hover{background:var(--line)}
+button:disabled{cursor:default;opacity:.5}
+button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav{gap:1px;color:var(--muted);margin-left:-5px}
+nav button{padding:6px 10px;font-size:13px}
+nav button[aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:600}
+#copy{margin-left:auto}
+textarea{display:block;padding:0;margin:26px 0 14px;background:none;border:none;width:100%;resize:vertical;font-size:clamp(21px,3.8vw,27px);line-height:1.36;min-height:115px;letter-spacing:-.55px;outline:0}
+textarea::placeholder{color:#a4a195}
+#record{display:flex;align-items:center;justify-content:center;gap:10px;color:#fff;background:#d8391b;min-width:121px;padding:12px 20px;border-radius:28px;font-weight:600;font-size:15px}
+#record:before{content:"";width:11px;height:11px;border-radius:50%;background:currentColor}
+#record:hover{background:#b22e14}
+#record.active{background:#28251e}
+#record.active:before{border-radius:2px}
+#meter{width:66px;accent-color:var(--accent)}
+#status,.meta,summary,footer{font-size:13px;color:var(--muted)}
+#status{margin-left:auto}
+#upload{color:var(--muted)}
+audio{width:100%;height:36px;margin:18px 0 0}
+.examples{margin:18px 0 0;gap:3px;color:var(--muted)}
+.examples button{font-size:13px;padding:6px 9px;color:var(--ink)}
+.examples button:before{content:'▶';font-size:9px;padding-right:6px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-top:15px;margin-top:26px;display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between}
+details{border-top:1px solid var(--line);margin-top:15px;padding-top:12px}
+summary{cursor:pointer}
+#choices{margin:12px 0;gap:6px}#choices button{font-size:15px;min-height:34px}#choices #moreFaces{background:transparent;color:var(--muted);font-size:13px;text-decoration:underline;text-underline-offset:3px}#words{margin:9px 0;gap:4px}
+#words button,#choices button{padding:4px 7px;background:var(--bg)}
+#words button[aria-pressed=true],#choices button[aria-pressed=true]{background:var(--soft);color:#a32f13}
+[hidden]{display:none!important}
+@media(max-width:540px){main{padding-top:18px}section{padding:14px}#status{width:100%;margin-top:5px}nav button{font-size:12px;padding:6px}header{margin-bottom:28px}.examples{gap:0}.examples .meta{width:100%}#meter{width:45px}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#191917;--card:#242421;--line:#383832;--ink:#f2f1ed;--muted:#b7b4ab;--soft:#fbded0}}
+</style>
+<main>
+<header><div class="brand"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="9" fill="#df4022"/><path d="M6 13v3m4-7v10m4-14v18m4-13v8m4-6v4" stroke="white" stroke-linecap="round" stroke-width="2"/></svg>Mana</div><span class="local">On this Mac</span></header>
+<h1>Type how you sound.</h1>
+<p>Hold <kbd>Space</kbd> or tap Record. Speak for up to 20 seconds.</p>
+<section>
+<nav aria-label="Output"><button data-key="rich" aria-pressed="true">Kaomoji</button><button data-key="emphasis" aria-pressed="false">Emphasis</button><button data-key="raw" aria-pressed="false">Original</button><button id="copy" disabled>Copy</button></nav>
+<textarea id="out" aria-label="Editable transcript" rows="3" placeholder="Your words will appear here…" spellcheck="false"></textarea>
+<div class="row"><button id="record">Record</button><button id="upload">Open file</button><input hidden type="file" id="file" accept="audio/*,video/mp4,video/quicktime"><meter id="meter" hidden min="0" max="1"></meter><span id="status" role="status">Ready</span></div>
+<audio hidden controls id="play"></audio>
+<details id="inspect" hidden><summary>Review emphasis &amp; expression</summary>
+<div class="row" id="words"></div>
+<div class="row" id="choices" aria-label="Suggested kaomojis" hidden></div><span class="meta" id="note"></span>
+</details>
+</section>
+<div class="row examples"><span class="meta">Try a clip</span><button data-clip="won">We won</button><button data-clip="lost">We lost him</button><button data-clip="love">I love this</button><button data-clip="task">Work</button><button data-clip="wanted">I wanted</button></div>
+<footer><span>ProWhistress · Whisper Small.en · Qwen3.5 0.8B</span><span id="time">English · Local inference</span></footer>
+</main>
+<script src="/ui.js"></script>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mana — Expressive dictation for Mac</title>
+<meta name="description" content="Speak a prompt. Keep the emphasis. Play with 5,000 kaomojis in Mana, an on-device dictation app for Mac.">
+<meta name="theme-color" content="#faf9f4">
+<meta property="og:image" content="cover.jpg">
+<link rel="icon" href="mana.png">
+<link rel="stylesheet" href="mana.css">
+</head>
+<body>
+<header><a href="./" class="brand"><img src="mana.png" width="53" height="53" alt="">Mana</a>
+<nav><button data-open="about">How it works</button><button id="watch" data-open="film"><svg viewBox="0 0 20 20" width="17" aria-hidden="true"><path d="M4 3Q4 1 6 2L17 9Q19 10 17 11L6 18Q4 19 4 17Z" fill="currentColor"/></svg>Watch the demo</button></nav></header>
+<main>
+<section class="intro">
+<h1>Say it like you <em>mean it.<svg viewBox="0 0 354 30" preserveAspectRatio="none" aria-hidden="true"><path d="M5 22 Q140 -4 344 13 Q240 10 74 25" stroke="#ffc400" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg></em></h1>
+<p>Mana turns your voice into prompts that sound like you. <br>Word emphasis and kaomojis, entirely on your Mac.</p>
+</section>
+<section id="stage" aria-label="Interactive dictation examples">
+<button class="sticker s1" data-preset="1" aria-label="Play I love this">(♡‿♡)</button>
+<button class="sticker s2" data-preset="2" aria-label="Play We won">٩(ˊᗜˋ*)و</button>
+<button class="sticker s3" data-preset="3" aria-label="Play We lost him">(╥﹏╥)</button>
+<button class="sticker s4" data-preset="0" aria-label="Flip the table">(╯°□°)╯</button>
+<div id="deck">
+<div class="rail"><span class="brand-mini"><i></i> MANA<span> / </span>VOICE SAMPLER</span><div class="grill"></div><button id="sound" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9Z"/><path class="on" d="M15.5 8.5q3 3.5 0 7M18.5 5.5q6 6.5 0 13"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg></button></div>
+<div class="top">
+<div id="screen">
+<div class="bar"><div id="modes"><button data-mode="0">Plain</button><button data-mode="1">Emphasis</button><button data-mode="2" aria-pressed="true">Mana</button></div>
+<button id="copy" aria-label="Copy prompt"><span>Copy</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v12h1"/></svg></button></div>
+<div id="output" aria-live="polite" aria-atomic="true"><span id="words">FIX THIS BUG</span> <span id="face">(╯°□°)╯︵ ┻━┻</span></div>
+<div class="screen-bottom"><span id="status">Custom example</span><div id="wave" aria-hidden="true"></div></div>
+</div>
+<div class="knobbox">
+<span class="tiny">EXPRESSION</span>
+<div class="rotary"><div id="ticks"></div><button id="knob" role="slider" aria-label="Expression" aria-valuemin="0" aria-valuemax="2" aria-valuenow="2" aria-valuetext="Mana" title="Turn to change expression. Use arrow keys, click, or drag."><i></i></button></div>
+<div class="ends"><button data-mode="0" aria-label="Turn down">−</button><button data-mode="2" aria-label="Turn up">+</button></div>
+</div>
+</div>
+<div class="pads" aria-label="Sample keys">
+<button data-preset="0" aria-pressed="true"><small>1</small><b>(╯°□°)╯</b>Rage</button>
+<button data-preset="1"><small>2</small><b>(♡‿♡)</b>Love</button>
+<button data-preset="2"><small>3</small><b>٩(ˊᗜˋ*)و</b>Win</button>
+<button data-preset="3"><small>4</small><b>(╥﹏╥)</b>Loss</button>
+<button data-preset="4"><small>5</small><b class="bars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10v4m5-9v14m5-17v20m5-16v12m5-9v6"/></svg></b>Stress</button>
+<button id="mix"><small>R</small><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m17 3 4 4-4 4M3 17h2c6 0 7-10 13-10h3M3 7h2q3 0 5 3m4 5q2 2 4 2h3m-4-4 4 4-4 4"/></svg></b>Remix</button>
+</div>
+</div>
+<div class="caption"><svg width="49" height="35" viewBox="0 0 50 35" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M48 28Q14 35 6 5m-4 13L6 5l12 8"/></svg><span>Tap a key or press <kbd>1</kbd>–<kbd>5</kbd> to play</span></div>
+</section>
+<div class="details"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M2 20h20"/></svg>100% local on Mac</span><i></i><span>Modified Whisper + Qwen 0.8B</span><i></i><button data-open="library">Explore 5,000 kaomojis ↗</button></div>
+</main>
+<dialog id="film" aria-label="Mana launch film"><button class="close" aria-label="Close">×</button><video controls playsinline preload="none" poster="cover.jpg" src="mana.mp4"><track kind="captions" srclang="en" label="English" src="captions.vtt"></video></dialog>
+<dialog id="about" aria-labelledby="how"><button class="close" aria-label="Close">×</button><img src="mana.png" alt="" width="68" height="68"><h2 id="how">How Mana works</h2>
+<p>Click a text field on your Mac. Hold <kbd>⌃ Control</kbd> + <kbd>⌥ Option</kbd>, speak, then release. Mana types at the cursor. You decide when to send.</p>
+<p><strong>Plain</strong> keeps the transcript. <strong>Emphasis</strong> uses a modified Whisper model to capitalize stressed words. <strong>Mana</strong> adds an optional kaomoji. Qwen 0.8B estimates mood and a local ranker searches 5,000 faces.</p>
+<p>The Mac prototype handles up to 20 seconds of English at a time. The sampler plays synthetic clips with precomputed results. Rage and remixes are custom examples. No microphone required.</p>
+<button class="solid" data-open="film">Watch the demo</button></dialog>
+<dialog id="library" aria-labelledby="explore"><button class="close" aria-label="Close">×</button><h2 id="explore">Pick a kaomoji</h2><p>Choose a face to remix the current prompt.</p>
+<div class="filters"><select aria-label="Mood" id="mood"></select><span id="count"></span></div><div id="choices"></div>
+<div class="pages"><button id="prev" aria-label="Previous page">←</button><a href="kaomoji-license.txt" target="_blank" rel="noopener">Kaomojiya collection</a><button id="next" aria-label="Next page">→</button></div>
+</dialog>
+<script src="faces.js"></script><script src="mana.js"></script>
+</body></html>

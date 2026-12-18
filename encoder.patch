@@ -1,0 +1,16 @@
+--- model.py
++++ model.py
+@@ -575,0 +576,3 @@
++        encoder = self.whisper_model.get_encoder()(
++            input_features, attention_mask=attention_mask, output_hidden_states=True, return_dict=True
++        )
+@@ -577 +580 @@
+-            input_features=input_features,
++            encoder_outputs=BaseModelOutput(last_hidden_state=encoder.last_hidden_state),
+@@ -587,2 +590,2 @@
+-        backbone_outputs = self.whisper_model(
+-            input_features=input_features,
++        backbone_outputs = self.whisper_model.model(
++            encoder_outputs=encoder,
+@@ -590,0 +594 @@
++            use_cache=False,

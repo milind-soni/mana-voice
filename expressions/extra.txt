@@ -1,0 +1,97 @@
+joy 1 aisatsu konbanwa|Friendly greeting and a wave|Hello everyone, nice to see you
+joy 2 good-morning taiyou sun|Sunny morning greeting|Good morning, sunshine
+joy 1 byebye tewofuru matane|A cheerful wave goodbye|See you later, bye
+joy 2 tanoshii gyapi|Enjoying the moment|I'm having so much fun
+joy 2 utau karaoke|Singing a song with joy|I love singing along to this song
+joy 2 matsuri hanabi|Watching bright fireworks at a festival|Look at those fireworks
+joy 1 delicious umai itadakimasu|Delighted by a tasty meal|This tastes delicious
+joy 2 drooling jururi|Eager and hungry|That looks yummy
+joy 2 star pikapika|Delighted by something shiny|It's sparkling, so pretty
+joy 1 kuchibue|Whistling a happy tune|Just whistling along
+joy 3 kyaa saikou|Overjoyed with excitement|This is the best thing ever
+joy 2 magic|Feeling magical and inspired|It feels like magic
+joy 1 understand sorena nodding|Agreeing with a friendly nod|Exactly, I agree with you
+joy 1 goo iine|Positive approval, thumbs up|Looks good to me
+joy 1 hai douzo|Friendly offer or acceptance|Here you go
+celebrate 3 kanpai beer|Raising a glass in celebration|Cheers to that
+celebrate 2 erai|Proud of someone else's achievement|You deserve this, I'm proud of you
+celebrate 3 wasshoi koronbia|Elated victory chant|Victory, we are the champions
+celebrate 2 oukan kami|Admiring an outstanding winner|You're a legend
+celebrate 2 gu check|A victorious thumbs up|Nailed it, success
+hype 3 ude morimori|Energized and full of strength|Full power, stronger than ever
+hype 2 run dash|Racing ahead, full speed|Hurry, let's run for it
+hype 2 kakkoii sunglasses|Cool self assurance|Feeling cool and confident
+hype 2 ehhen funsu|Proud confidence and determination|I've got this under control
+hype 2 bishi yubisashi|Determined pointing and action|That's the one, let's move
+hype 2 benkyou pasokon|Motivated to study or code|Time to focus, let's get coding
+hype 3 punch naguru|Punching the air, fighting spirit|Bring on the challenge
+hype 2 tobu boon|Flying ahead with energy|We're taking off
+hype 3 kamoon bakuhatsu|Explosive energy and momentum|Come on, turn it up to eleven
+hype 2 hipparu|Teamwork and pulling together|Let's pull together and keep going
+hype 1 kyoshu|Raising a hand to volunteer|I'll do it, count me in
+love 1 yumekawa ribbon|Dreamy, cute and dainty|That's just adorable
+love 2 surisuri ichaicha|Nuzzling with affection|I want to cuddle with you
+love 2 valentine bara|Romantic hearts and roses|Happy Valentine's Day
+love 1 nakayoshi nakama|Friends together|I'm glad we're friends
+love 2 uttori|Dreamy adoration|I'm completely charmed
+love 2 moeshinu toutoi|Overwhelmed by cuteness|Too cute for words
+love 1 fuwafuwa mofumofu|Soft and fluffy|So fluffy and soft
+love 1 nyaa cat kitty|Playful cat affection|I adore that little kitten
+love 1 dog nikukyuu|Puppy love and little paws|What a lovely puppy
+love 1 angel wing|Sweet angelic affection|You are an angel
+love 1 chokon|Cute and quiet company|Happy just sitting here with you
+love 2 ageru watasu sashidasu|Giving a kind gift|A little present for you
+love 1 hana haru|Gentle spring flowers|Beautiful flowers for you
+sad 2 sayounara|A tearful goodbye|It's so hard to say goodbye
+sad 1 shinmiri tooime|Wistful reflection and nostalgia|I miss those days
+sad 2 ijikeru tobotobo tohoho|Downcast and disheartened|Nothing's going my way today
+sad 3 gougoku|Sobbing uncontrollably|I'm sobbing my eyes out
+sad 2 yarareta owata|Feeling defeated|We got beaten, it's over
+sad 2 guaiwarui kaze|Sick and under the weather|I don't feel well
+sad 2 itai|Pain and hurt|Ouch, that hurt
+sad 3 shinikake gessori|Totally drained and exhausted|I'm completely wiped out
+sad 2 tokeru atsui|Melting from the heat|It's so hot, I'm melting
+sad 1 urayamashii|Wistful envy|I'm jealous, I wish I could too
+annoyed 1 fuun magao|Unimpressed blank stare|I'm not impressed
+annoyed 2 suneru fukurettsura|Pouting and sulking|Hmph, that's not fair
+annoyed 2 tsukkomi|Exasperated comeback|What on earth are you doing
+annoyed 2 donbiki kimochiwarui|Repulsed and disgusted|Ew, that's gross
+annoyed 1 irane suteru|Dismissive rejection|No thanks, I don't want it
+annoyed 2 oteage muri|Giving up in frustration|I give up, this is impossible
+annoyed 1 mendokusai|Bored and reluctant|What a hassle
+annoyed 2 shikametsura miken-shiwa|Frowning in disapproval|I can't stand this
+annoyed 1 giri gaman|Gritting teeth and holding back|I'm running out of patience
+angry 2 chuui dame|Stern objection, stop or warning|No, don't do that
+angry 3 abareru jitabata|Throwing a tantrum|I'm losing my temper
+angry 3 gao ikaku oni|Roaring in fury|I'm absolutely furious
+angry 2 buu shitauchi|Angry protest|Boo, this is unacceptable
+amused 1 sneaky kosokoso|Sneaky playful mischief|Nobody will ever know
+amused 2 aori waruikao|Cheeky teasing and smirking|Gotcha, I was joking
+amused 2 herahera muhuhu ehehe|Giggling to yourself|Hehe, that tickles
+amused 1 tobokeru|Playing innocent|Who, me
+amused 2 paa aho|Goofy and silly|Just goofing around
+amused 1 tsu|Amused shrug|Oh well, whatever
+amused 2 biyoon|Bouncy and playful|Boing, here I come
+amused 1 glasses|Playful nerdy grin|Well actually, fun fact
+surprise 2 shirome|Dazed and stunned|I'm in complete disbelief
+surprise 1 kubiwokashigeru hanya|Puzzled tilt of the head|Hmm, what is that
+surprise 1 kangaeru omou uun|Curious, thinking deeply|Hmm, I wonder why
+surprise 1 kyorokyoro dokodoko sagasu|Looking around in confusion|Where did it go
+surprise 3 gyaa yabai|Startled gasp|What a shock
+surprise 2 guruguru|Dizzy and bewildered|My head is spinning
+surprise 3 kizetsu fall|Fainting from shock|I almost fainted
+nervous 2 nigawarai|Awkward smile or nervous laughter|Well, that was embarrassing
+nervous 3 nigeru kiken|Running from danger|Help, get me out of here
+nervous 2 tasukete|Urgently asking for help|Oh no, help me
+nervous 1 zawazawa yureru|A little unsettled|I've got a bad feeling
+nervous 2 samui|Shivering in the cold|I'm absolutely freezing
+nervous 1 iyan kakureru|Bashful embarrassment|I'm too shy
+pleading 2 bow|Bowing humbly|My apologies
+pleading 1 yoroshiku|A polite hopeful request|I'm counting on you
+pleading 2 namunamu|Sincere wish|I'm praying for this to work
+relief 1 goron gorogoro|Lying down for a rest|Finally time to rest
+relief 1 yurui|Relaxed and taking it easy|I'm just chilling
+relief 1 cafe ocha|Relaxing with a warm drink|Time for a coffee break
+relief 2 otsukaresama|Rest after working hard|What a day, time to unwind
+relief 1 oide odaijini|Reassuring someone|Take care and get well soon
+relief 2 tadaima okaeri|Happy homecoming|It's good to be home

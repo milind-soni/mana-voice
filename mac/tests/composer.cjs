@@ -1,0 +1,35 @@
+const {app, BrowserWindow} = require('electron')
+const {spawn} = require('node:child_process')
+const {mkdtempSync} = require('node:fs')
+const {tmpdir} = require('node:os')
+const {join} = require('node:path')
+const {once} = require('node:events')
+app.setPath('userData', mkdtempSync(join(tmpdir(), 'mana-composer-')))
+app.whenReady().then(async () => {
+  const win = new BrowserWindow({width:400,height:150,show:false,webPreferences:{sandbox:true,contextIsolation:true,nodeIntegration:false,partition:'mana-test'}})
+  const page = `<title>Mana test</title><div id="prompt" contenteditable="true" class="ProseMirror" role="textbox" aria-multiline="true"><p><br></p></div><input id="other"><input type="password" id="secret"><button id="button">Send</button>
+  <script>
+  window.changes=0;window.enters=0
+  document.addEventListener('input',()=>window.changes++)
+  document.addEventListener('keydown',e=>{if(e.key==='Enter')window.enters++})
+  </script>`
+  await win.loadURL("data:text/html;charset=utf-8,"+encodeURIComponent(page))
+  win.show()
+  app.focus({steal:true})
+  win.focus()
+  win.webContents.focus()
+  app.on('accessibility-support-changed', (_e, on) => console.log('Accessibility changed',on))
+  if (process.env.MANA_TEST_AX) app.setAccessibilitySupportEnabled(true)
+  const run = code => win.webContents.executeJavaScript(code)
+  await run("document.querySelector('#prompt').focus()")
+  console.log("Test window",win.isFocused(),win.webContents.isFocused(),await run("document.hasFocus()"))
+  const child=spawn(process.env.MANA_DRIVER,[String(process.pid)],{stdio:'inherit'})
+  if(process.env.MANA_SWITCH) setTimeout(()=>run("document.querySelector('#other').focus()"),340)
+  const [status]=await once(child,'exit')
+  console.log("AX enabled",app.isAccessibilitySupportEnabled?.() ?? app.accessibilitySupportEnabled)
+  const result=await run("({focused:document.activeElement.id,text:document.querySelector('#prompt').textContent,changes,enters,other:document.querySelector('#other').value})")
+  console.log(result)
+  const ok=status===0 && result.enters===0 && (process.env.MANA_SWITCH ? !result.text && !result.changes && result.focused==='other' : result.text==="Hello Mana! (╥﹏╥) 👩🏽‍🍳" && result.changes>0) && !result.other
+  app.exit(ok?0:1)
+}).catch(err=>{console.error(err);app.exit(2)})
+setTimeout(()=>app.exit(3),15000)
